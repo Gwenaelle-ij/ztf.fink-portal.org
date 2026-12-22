@@ -62,11 +62,11 @@ The interface provides several interactive features:
 - Asteroid reference frame (x, y, z axes).
 - Reset to the computed observation orientation.
 - OBJ model export.
-
+  
 ## Technical documentation
 
-Further information about the scientific methods,
-mathematical conventions, coordinate transformations,
-convex lightcurve inversion and implementation details
-can be found in the
-[technical documentation](technical_documentation.pdf).
+For further details on the mathematical formulation, asteroid orientation,
+convex lightcurve inversion (LCI), and implementation in the Fink portal,
+please refer to the following document:
+
+[Technical documentation: 3D visualization of asteroids (PDF)](./Technical_documentation__3D_visualization_of_asteroids.pdf)
